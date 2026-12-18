@@ -178,7 +178,3 @@ Book Mode uses finger states instead of a trained gesture classifier. Each recog
 ## Future Improvements
 
 Possible improvements include normalizing hand landmarks, adding unknown-gesture rejection, testing pose recognition on unseen performers, and saving annotated documents for later use.
-
-## Author
-
-Hariprasad Reddy
